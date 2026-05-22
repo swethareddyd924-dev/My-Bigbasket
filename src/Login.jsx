@@ -18,12 +18,12 @@ function Login() {
 	   window.location.reload();
     }
     else{
-        alert("login Fail Please wake up check code")
+       alert("login Fail Please wake up check code")
     }
-
-  };
+  }
   return (
     <>
+       <h1 className="orders-title">Login</h1>
       <form onSubmit={handleSubmit(loginLogics)}>
         <input
           type="email"

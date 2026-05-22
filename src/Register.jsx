@@ -1,6 +1,6 @@
 import React from "react";
 import { useForm } from "react-hook-form";
-
+import Swal from "sweetalert2";
 function Register() {
   const { register, handleSubmit, reset } = useForm();
 
@@ -8,7 +8,14 @@ function Register() {
     let users = JSON.parse(localStorage.getItem("users")) || [];
     users.push(userdata);
     localStorage.setItem("users", JSON.stringify(users));
-    alert("Registration successful!");
+    Swal.fire({
+  title: 'Success!',
+  text: 'Registration successful!',
+  icon: 'success',
+  confirmButtonColor: '#4CAF50', 
+  timer: 2000
+});
+
     reset();
   };
 
@@ -50,6 +57,22 @@ function Register() {
 
         <button className="submit-btn" type="submit"> Register </button>
       </form>
+        
+        <div> 
+          <h3>Connect With Us</h3> 
+          <p>Stay updated with recipes, promotions, and daily clean-eating tips.</p> 
+          <div className="social-links-grid"> 
+            <a><span role="img" aria-label="YouTube">📺</span>YouTube</a> 
+            <a><span role="img" aria-label="WhatsApp">💬</span>WhatsApp</a> 
+            <a><span role="img" aria-label="Instagram">📸</span>Instagram</a> 
+            <a><span role="img" aria-label="Email">✉️</span>Email</a> 
+          </div> 
+          <div> 
+            <p>© {new Date().getFullYear()} FreshFoods. All rights reserved.</p> 
+            <p>Designed & Developed by <span>Swetha Reddy</span></p> 
+          </div> 
+        </div> 
+      
     </div>
   );
 }

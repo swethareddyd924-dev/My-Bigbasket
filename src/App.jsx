@@ -79,20 +79,8 @@ function App() {
         <NavLink to="/juice">🍹Juice</NavLink>
         <NavLink to="/cart" >🛒Cart {cartQuantity}</NavLink> 
         <NavLink to="/orders">📦Orders</NavLink>
-
-        <div className="auth-links">
-          {user ? (
-            <>
-              <span style={{ color: 'white', marginRight: '10px' }}>Welcome {user.name}</span>
-              <button onClick={logout}>Logout</button>
-            </>
-          ) : (
-            <>
-        <NavLink to="/register">Register</NavLink>
-        <NavLink to="/login">Login</NavLink>
-         </>
-          )}
-        </div>
+        <NavLink to="/register">📝Register</NavLink>
+        <NavLink to="/login">🔒Login</NavLink>
       </nav>
           
       <div className="page">

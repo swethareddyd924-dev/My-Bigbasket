@@ -22,7 +22,7 @@ function Orders() {
   ));
   return (
     <div className="orders-container">
-      <h1 className="orders-title">Your Order History</h1>
+      <h1 className="orders-title">📜Your Order History</h1>
       <ol className="orders-list">
         {finalOrdersListItems}
       </ol>
