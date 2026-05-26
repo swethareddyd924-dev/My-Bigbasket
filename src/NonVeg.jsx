@@ -25,7 +25,7 @@ function NonVeg() {
     { id: 17, name: 'Prawns Curry', price: 320,discount:10.99,rating: 4.4, imageurl: "/nonveg/Prawn-Curry.jpg", description: 'Prawn curry' }
   ];
 
-  const itemsPerPage = 3;
+  const itemsPerPage = 6;
   const [currentPage, setCurrentPage] = useState(1);
   const dispatch = useDispatch();
 
@@ -49,14 +49,19 @@ function NonVeg() {
         {item.discount > 0 && (
           <span className="discount-badge">{item.discount}% OFF</span>
         )}
+        <span className="nonveg-badge">
+            <span className="nonveg-dot"></span>
+          </span>
+
       </div>
             <h3>{item.name}</h3>
 
-            <div className="rating-container" style={{ margin: "5px 0", display: "flex", alignItems: "center", gap: "5px" }}>
-                  <span className="stars" style={{ color: "#FFD700", fontSize: "16px" }}>
-                    {"★".repeat(Math.floor(item.rating))}
+            <div className="rating-container" >
+                  <span className="stars" >
+                   <span className="filled" >{"★".repeat(Math.floor(item.rating))} </span>
+                    <span className="filled" >{"☆".repeat(5 - Math.floor(item.rating))}</span>
                   </span>
-                  <span className="rating-value" style={{ fontSize: "13px", color: "#666", fontWeight: "600" }}>
+                  <span className="rating-value">
                     ({item.rating})
                   </span>
                 </div>

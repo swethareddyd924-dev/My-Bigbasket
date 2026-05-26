@@ -22,13 +22,12 @@ function Juice() {
     { id: 15, name: 'Virgin Mojito', price: 239,discount:18,rating: 4.7, imageurl: "/juice/virgin-mojito.jpg", description: 'Muddled fresh mint and lime slices topped with sparkling club soda.' },
   ];
 
-  const itemsPerPage = 3;
+  const itemsPerPage = 6;
   const [currentPage, setCurrentPage] = useState(1);
 
   const totalPages = Math.ceil(juiceItems.length / itemsPerPage);
   const startIndex = (currentPage - 1) * itemsPerPage;
   const selectedItems = juiceItems.slice(startIndex, startIndex + itemsPerPage);
-  
   let dispatch = useDispatch();
   return (
     <>
@@ -43,13 +42,17 @@ function Juice() {
         {item.discount > 0 && (
           <span className="discount-badge">{item.discount}% OFF</span>
         )}
+        <span className="juice-badge">
+            <span className="juice-dot"></span>
+          </span>
       </div>
             <h3>{item.name}</h3>
-             <div className="rating-container" style={{ margin: "5px 0", display: "flex", alignItems: "center", gap: "5px" }}>
-                  <span className="stars" style={{ color: "#FFD700", fontSize: "16px" }}>
-                    {"★".repeat(Math.floor(item.rating))}
+             <div className="rating-container" >
+                  <span className="stars" >
+                   <span className="filled" >{"★".repeat(Math.floor(item.rating))} </span>
+                    <span className="filled" >{"☆".repeat(5 - Math.floor(item.rating))}</span>
                   </span>
-                  <span className="rating-value" style={{ fontSize: "13px", color: "#666", fontWeight: "600" }}>
+                  <span className="rating-value" >
                     ({item.rating})
                   </span>
                 </div>

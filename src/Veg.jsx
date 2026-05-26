@@ -28,7 +28,7 @@ function Veg() {
   {id:17, name:'Aloo chaat', price:200, discount:10, rating: 4.1, imageurl:"/veg/aloo chaat.jpg", description:'Tangy and spicy street snack made with fried potato cubes and chutneys'}
 ];
 
-  const itemsPerPage = 3;
+  const itemsPerPage = 6;
   const [currentPage, setCurrentPage] = useState(1);
 
   const totalPages = Math.ceil(vegItems.length / itemsPerPage);
@@ -44,24 +44,27 @@ function Veg() {
           <div className="card" key={item.id}>
             <div className="image-container">
               <img src={item.imageurl} alt={item.name} />
+      
               {item.discount > 0 && (
                 <span className="discount-badge">{item.discount}% OFF</span>
               )}
+              <div>
+             <span className="veg-badge">
+          <span className="veg-dot"></span>
+        </span>
+        </div>
             </div>
 
             <h3>{item.name}</h3>
-
-             <div className="rating-container" style={{ margin: "5px 0", display: "flex", alignItems: "center", gap: "5px" }}>
-                  <span className="stars" style={{ color: "#FFD700", fontSize: "16px" }}>
-                    {"★".repeat(Math.floor(item.rating))}
+            <div className="rating-container" >
+                  <span className="stars" >
+                   <span className="filled" >{"★".repeat(Math.floor(item.rating))} </span>
+                    <span className="filled" >{"☆".repeat(5 - Math.floor(item.rating))}</span>
                   </span>
-                  <span className="rating-value" style={{ fontSize: "13px", color: "#666", fontWeight: "600" }}>
+                  <span className="rating-value">
                     ({item.rating})
                   </span>
                 </div>
-
-        
-
            <p className="price"><span className="amount">₹{item.price}</span></p>
             <p>{item.description}</p>
               <button onClick={() => {dispatch(addToCart(item));toast.success(`${item.name} added to cart!`);}}>Add to Cart</button>

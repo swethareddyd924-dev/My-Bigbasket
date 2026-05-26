@@ -1726,3 +1726,330 @@ form button[type="submit"]:hover {
 form button[type="submit"]:active {
   transform: scale(0.98);
 }
+
+
+.rating-container {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #f8f9fa;
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+.stars {
+  font-size: 14px;
+  display: flex;
+  gap: 2px;
+}
+
+.stars .filled {
+  color: #ffc107; /* Vibrant gold */
+}
+
+.stars .empty {
+  color: #dee2e6; /* Light grey */
+}
+
+.rating-value {
+  color: #495057;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* Ensure the image container serves as the positioning anchor */
+.image-container {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px; /* Optional: smooths corners */
+}
+
+/* Base style for the outer square box */
+.diet-indicator {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 16px;
+  height: 16px;
+  border: 2px solid transparent;
+  background-color: #ffffff; /* White background makes it pop over dark images */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 2px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+  z-index: 2;
+}
+
+/* Ensure the container allows absolute positioning for children */
+.image-container {
+  position: relative;
+  display: inline-block; /* Or block depending on your layout */
+}
+
+/* Style for the square border */
+/* Style for the square border positioned on the right side */
+.veg-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px; /* Changed from left to right */
+  width: 20px;
+  height: 20px;
+  border: 2px solid #0f8a45;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 3px;
+  z-index: 10;
+}
+
+/* Style for the green dot inside */
+.veg-dot {
+  width: 10px;
+  height: 10px;
+  background-color: #0f8a45;
+  border-radius: 50%;
+}
+/* Ensure container allows absolute positioning */
+.image-container {
+  position: relative;
+  display: inline-block;
+}
+
+/* Style for the red square border */
+.nonveg-badge {
+   position: absolute;
+  top: 10px;
+  right: 10px; /* Changed from left to right */
+  width: 20px;
+  height: 20px;
+  border: 2px solid #cc0000 ;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 3px;
+  z-index: 10;
+}
+
+/* Style for the red triangle/dot inside */
+.nonveg-dot {
+   width: 10px;
+  height: 10px;
+  background-color: #cc0000;
+  border-radius: 50%;
+}
+
+.image-container {
+  position: relative;
+  display: inline-block; /* Or block depending on your layout */
+}
+
+/* Style for the square border */
+/* Style for the square border positioned on the right side */
+.juice-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px; /* Changed from left to right */
+  width: 20px;
+  height: 20px;
+  border: 2px solid #fc8b4a;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 3px;
+  z-index: 10;
+}
+
+/* Style for the green dot inside */
+.juice-dot {
+  width: 10px;
+  height: 10px;
+  background-color: #fc8b4a;
+  border-radius: 50%;
+}
+
+
+.hero-section {
+  /* Replace with your local path or image URL */
+  background-image: linear-gradient(rgba(224, 222, 222, 0.5), rgba(228, 223, 223, 0.5)), url('https://png.pngtree.com/thumb_back/fh260/background/20190221/ourmid/pngtree-blue-literary-fresh-food-image_15045.jpg');
+  
+  /* Core background scaling properties */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  
+  /* Layout positioning */
+  display: flex;
+  align-items: center;
+  min-height: 80vh; /* Adjust height as needed */
+  padding: 40px;
+}
+
+.hero-text {
+  max-width: 600px;
+  color: #ffffff; /* Ensures text is visible over dark overlay */
+}
+
+
+
+
+
+.menu-preview-section {
+  padding: 60px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.menu-card {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  padding: 20px;
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-5px);
+}
+
+.menu-tag {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  background: #ffebd2;
+  color: #ff9f1c;
+}
+
+.menu-tag.veg { background: #e8f5e9; color: #2e7d32; }
+
+.menu-img-container {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.menu-img-container img {
+  width: 160px;
+  height: 160px;
+  object-fit: contain;
+}
+
+.menu-info h3 {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.menu-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu-footer .price {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #2e7d32;
+}
+
+.add-to-cart-btn {
+  background: #2e7d32;
+  color: #fff;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: opacity 0.2s;
+}
+
+.add-to-cart-btn:hover {
+  opacity: 0.9;
+}
+
+.scroll-container-wrapper {
+  overflow: hidden;
+  width: calc(100% + 80px); /* Offsets the 40px hero padding */
+  margin-left: -40px;      /* Pulls marquee edge-to-edge across screen */
+  padding: 20px 0;
+}
+
+/* Flex Container handling the continuous row layout */
+.categories-circle-flex {
+  display: inline-flex;       
+  flex-direction: row;        
+  white-space: nowrap;        
+  gap: 30px;
+  padding-left: 15px;
+  animation: slideMarquee 20s linear infinite; 
+}
+
+/* Pause the moving animation when a user hovers over an item */
+.scroll-container-wrapper:hover .categories-circle-flex {
+  animation-play-state: paused;
+}
+
+/* Individual Item Card Structure */
+.category-circle-item {
+  display: inline-flex;       
+  flex-direction: column;     
+  align-items: center;
+  cursor: pointer;
+  flex-shrink: 0;             
+}
+
+/* Perfect Circle for the Image Wrapper */
+.circle-image-wrapper {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  border: 3px solid #fff;
+  outline: 2px solid #c4f8fc; 
+}
+
+.circle-thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+}
+
+/* Enhanced visibility for text over background images */
+.category-label {
+  margin-top: 12px;
+  font-weight: 600;
+  font-size: 15px;
+  color: #ffffff; 
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6); 
+}
+
+.category-circle-item:hover {
+  transform: scale(1.08);
+  transition: transform 0.2s ease;
+}
+
+/* Keyframes that handle the seamless left shift */
+@keyframes slideMarquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%); 
+  }
+}

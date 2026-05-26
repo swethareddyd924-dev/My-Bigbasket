@@ -57,7 +57,7 @@ function App() {
             spread: 55,
             origin: { x: 1 } 
           });
-
+        
           if (Date.now() < end) {
             requestAnimationFrame(frame);
           }
