@@ -83,7 +83,8 @@ function Cart() {
                  return (
                        <div className="cart-container">
                      {cartItems.length === 0 ? (
-                           <h3 className="cart-empty">Your cart is empty</h3>
+                           <h3 className="cart-empty">Your cart is empty🛒<br /><h5>Add delicious food from the menu 🍽️</h5></h3>
+                           
                        ) : (
                               <>
                    

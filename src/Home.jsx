@@ -218,23 +218,6 @@ const Home = () => {
           ))} 
         </div> 
       </section> 
-
-      <footer className="brand-footer"> 
-        <div className="footer-content"> 
-          <h3>Connect With Us</h3> 
-          <p>Stay updated with recipes, promotions, and daily clean-eating tips.</p> 
-          <div className="social-links-grid"> 
-            <a><span role="img" aria-label="YouTube">📺</span>YouTube</a> 
-            <a><span role="img" aria-label="WhatsApp">💬</span>WhatsApp</a> 
-            <a><span role="img" aria-label="Instagram">📸</span>Instagram</a> 
-            <a><span role="img" aria-label="Email">✉️</span>Email</a> 
-          </div> 
-          <div className="footer-credits"> 
-            <p>© {new Date().getFullYear()} FreshFoods. All rights reserved.</p> 
-            <p className="developer-tag">Designed & Developed by <span className="dev-name">Swetha Reddy</span></p> 
-          </div> 
-        </div> 
-      </footer> 
     </div> 
   );
 };
